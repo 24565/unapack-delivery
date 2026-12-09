@@ -1,0 +1,17 @@
+{
+  "name": "unapack-delivery",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply unapack-delivery-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply unapack-delivery-db --remote"
+  },
+  "dependencies": {
+    "hono": "^4.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

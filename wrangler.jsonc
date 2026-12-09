@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "unapack-delivery",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-09",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  }
+  // D1 데이터베이스를 생성한 뒤 아래 주석을 해제하고 database_id를 입력하세요:
+  // "d1_databases": [
+  //   {
+  //     "binding": "DB",
+  //     "database_name": "unapack-delivery-db",
+  //     "database_id": "여기에-D1-DATABASE-ID-입력",
+  //     "migrations_dir": "migrations"
+  //   }
+  // ]
+}
